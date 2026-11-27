@@ -13,8 +13,15 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Check out source
+      - name: Check out SproutOS
         uses: actions/checkout@v4
+
+      - name: Check out Limine binary tools
+        uses: actions/checkout@v4
+        with:
+          repository: limine-bootloader/limine
+          ref: v8.x-binary
+          path: limine
 
       - name: Install Rust target
         uses: dtolnay/rust-toolchain@stable
