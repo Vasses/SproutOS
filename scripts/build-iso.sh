@@ -13,7 +13,7 @@ for file in limine-bios.sys limine-bios-cd.bin limine-uefi-cd.bin; do
   [ -f "$LIMINE_DIR/$file" ] || { echo "Missing $LIMINE_DIR/$file" >&2; exit 1; }
 done
 
-"$ROOT/scripts/build-kernel.sh"
+sh "$ROOT/scripts/build-kernel.sh"
 rm -rf "$ISO_ROOT"
 mkdir -p "$ISO_ROOT/boot/limine"
 cp "$ROOT/target/x86_64-unknown-none/release/sproutos" "$ISO_ROOT/boot/sproutos.elf"
