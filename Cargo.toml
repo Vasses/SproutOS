@@ -3,18 +3,11 @@ name = "sproutos"
 version = "0.1.0"
 edition = "2021"
 
-[[bin]]
-name = "sproutos"
-path = "src/main.rs"
-test = false
-bench = false
-
-[dependencies]
-bootloader_api = "0.11"
-
 [profile.dev]
 panic = "abort"
 
 [profile.release]
 panic = "abort"
-
+opt-level = 2
+lto = true
+codegen-units = 1
