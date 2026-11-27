@@ -1,6 +1,6 @@
 # Copyright and All Rights Reserved
 
-**Copyright © 2026 Vase. All rights reserved.**
+**Copyright © 2026 Vasse. All rights reserved.**
 
 Unless otherwise stated, all original content in this repository,
 including its source code, documentation, designs, images, and other
